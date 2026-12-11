@@ -1,4 +1,4 @@
-# Clicksaver-PRK-Spiritech
+# Clicksaver PRK Spiritech
 Clicksaver for Spiritech
 
 
